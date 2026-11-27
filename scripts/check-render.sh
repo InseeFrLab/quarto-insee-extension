@@ -5,7 +5,8 @@
 #   3. après installation depuis GitHub (extension dans _extensions/<owner>/insee-clair)
 #
 # Échoue si quarto renvoie une erreur, si une ressource est introuvable
-# ("Could not fetch resource"), si un shortcode est inconnu, si une image n'est pas
+# ("Could not fetch resource"), sur tout autre avertissement quarto (shortcode,
+# variable ou métadonnée inconnus…), si une image n'est pas
 # intégrée au HTML (embed-resources: true) ou, sans embed-resources, si un fichier
 # référencé manque ou a un chemin absolu (HTML non déplaçable).
 #
@@ -40,7 +41,9 @@ check_one() { # $4 = embed | noembed
   [ $status -ne 0 ]                                  && problems+=("quarto render a échoué (code $status)")
   grep -q "Could not fetch resource" "$log"          && problems+=("$(grep -c 'Could not fetch resource' "$log") ressource(s) introuvable(s)")
   grep -qE "^(\x1b\[[0-9;]*m)?ERROR" "$log"          && problems+=("erreur(s) dans la sortie quarto")
-  grep -q "Shortcode '.*' not found" "$log"         && problems+=("shortcode(s) introuvable(s) : $(grep -o "Shortcode '[^']*'" "$log" | sort -u | tr '\n' ' ')")
+  local warns
+  warns="$(grep -E "WARN" "$log" | grep -v "Could not fetch resource" | sed -E 's/.*WARN[A-Z]*[^)]*\)? *//' | sort -u)"
+  [ -n "$warns" ]                                    && problems+=("avertissement(s) quarto : $(echo "$warns" | tr '\n' ';')")
   if [ -z "$html" ]; then
     problems+=("aucun HTML produit")
   elif [ "$mode" = noembed ]; then
