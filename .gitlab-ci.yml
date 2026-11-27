@@ -1,29 +1,43 @@
+# Rend la présentation de documentation (index.qmd) et la publie sur GitLab Pages
+# (gitlab.insee.fr : image interne et runners « docker »).
+
 include:
-  - "_variables.yml"
+  - "_variables.yml"   # fournit COULEURFORMAT (clair / sombre)
 
 variables:
   GIT_SSL_NO_VERIFY: "1"
-  
+  # cache renv dans le projet, pour pouvoir le conserver d'un pipeline à l'autre
+  RENV_PATHS_CACHE: "$CI_PROJECT_DIR/.cache/renv"
+  # renv.lock pointe vers packagemanager.posit.co ; si le runner n'y a pas accès,
+  # décommenter et indiquer le miroir CRAN interne :
+  # RENV_CONFIG_REPOS_OVERRIDE: "https://<miroir-cran-interne>"
+
 image: gitlab-registry.insee.fr/datascience/registry-qf/onyxia-rstudio:r4.5.1
 
 pages:
-  tags :
-   - docker
+  tags:
+    - docker
+
+  cache:
+    key:
+      files:
+        - renv.lock
+    paths:
+      - .cache/renv
 
   script:
-  - echo 'couleur du format choisie :'
-  - echo $COULEURFORMAT
-  - echo 'Deploy presentation to Gitlab pages'
-  - Rscript -e 'install.packages(c("yaml", "jsonlite", "htmltools", "digest", "knitr", "rmarkdown", "dplyr", "DT", "plotly","leaflet","RColorBrewer","sf","gapminder"))'
-  - Rscript -e 'print(getwd())'
-  
-#Pour modifier le format sur gitlab, modifier la valeur de cette variable dans le fichier _variables.yml
-  - quarto render index.qmd --to insee-$COULEURFORMAT-revealjs
-  
-  - mkdir -p public # on cree le repertoire public
-  - mv _output/* public/ # on copie les repertoires img et css (et leurs ss-rep) dans public
+    - echo "Format choisi (_variables.yml) : $COULEURFORMAT"
+    # paquets R aux versions de renv.lock (.Rprofile active renv)
+    - Rscript -e 'renv::restore(prompt = FALSE)'
+    - quarto render index.qmd --to insee-$COULEURFORMAT-revealjs
+    # la vidéo est appelée via data-modal-url : Quarto ne la copie pas
+    - cp -r videos _output/
+    - mkdir -p public
+    - mv _output/* public/
+
   artifacts:
     paths:
       - public
-  only:
-    - main
+
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
