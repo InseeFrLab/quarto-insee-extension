@@ -1,5 +1,16 @@
+# Site de documentation (index.qmd et ses dépendances) : pas copié par `quarto use template`
 index.qmd
-_quarto.yml
+0*.qmd
+R/
+data/
+renv/
+renv.lock
+params.yml
+*.Rproj
+LICENCE.md
+videos/
+# export ODT : pas encore prêt (images manquantes)
+template_writer.qmd
 dev.R
 _output/
 slides/
