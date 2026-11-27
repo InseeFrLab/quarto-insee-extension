@@ -27,7 +27,7 @@ params:
 # Titre de niveau 1
 
 :::{.logoTopRightTitre}
-![](img/LOGOS_NOUVELLE-AQUTAINE_SIGNATURE_CMJN.jpg)
+![](_extensions/insee-clair/ressources/img/logo_Regions/LOGOS_NOUVELLE-AQUTAINE_SIGNATURE_CMJN.jpg)
 :::
 
 ## Titre de niveau 2
@@ -37,7 +37,7 @@ titre de niveau 1
 :::
 
 :::{.logoTopLeftStandard}
-![](img/LOGOS_NOUVELLE-AQUTAINE_SIGNATURE_CMJN.jpg)
+![](_extensions/insee-clair/ressources/img/logo_Regions/LOGOS_NOUVELLE-AQUTAINE_SIGNATURE_CMJN.jpg)
 :::
 
 
