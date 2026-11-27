@@ -31,6 +31,11 @@ contributes:
       # fontawesome fournit un shortcode ({{< fa ... >}}), pas un plugin reveal.js
       shortcodes:
         - fontawesome
+      # embed-resources: true (défaut) -> un seul fichier .html autonome, images intégrées.
+      # Pour des fichiers séparés (HTML plus léger, rendu plus rapide, ex. GitLab Pages),
+      # mettre `embed-resources: false` dans l'en-tête du .qmd ou dans _quarto.yml.
+      # Le HTML est alors accompagné de <nom>_files/, _extensions/ et img/ : publier
+      # ou partager le dossier entier (avec output-dir, Quarto les copie dans _output/).
       embed-resources: true
       df-print: paged
       slide-number: c/t

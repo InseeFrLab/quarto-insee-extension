@@ -5,6 +5,9 @@ author: "Prénom Nom (Insee)"
 date: today
 lang: FR-fr
 format: insee-clair-revealjs
+# Par défaut, tout est intégré dans un seul fichier .html.
+# Décommenter pour produire des fichiers séparés (publier alors le dossier entier) :
+# embed-resources: false
 ---
 
 
