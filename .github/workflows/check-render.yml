@@ -1,0 +1,16 @@
+name: Vérification du rendu
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check-render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+      - name: Rendu du template (dépôt, quarto use template, owner/)
+        run: ./scripts/check-render.sh
