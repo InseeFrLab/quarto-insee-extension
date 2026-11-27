@@ -9,12 +9,12 @@ contributes:
         <link rel="icon" type="image/png" sizes="32x32"
           href="_extensions/inseefrlab/insee-clair/ressources/revealJs/insee_embleme_couleurs_RVB.svg">
 
-      logo: _extensions/inseefrlab/insee-clair/ressources/img/licences/cc/png/by-sa.png #uncomment here to add license logo for instance or comment to hide it
+      logo: ressources/img/licences/cc/png/by-sa.png #uncomment here to add license logo for instance or comment to hide it
       view-distance: 100 # keep all slides rendered → counter sees them all when rendering title slides
       mobile-view-distance: 100
 
       title-slide-attributes:
-        data-background-image: _extensions/inseefrlab/insee-clair/ressources/revealJs/1_Template-INSEE-Clair_premiere-page.svg
+        data-background-image: ressources/revealJs/1_Template-INSEE-Clair_premiere-page.svg
         data-background-size: contain
         data-background-opacity: "1"
       
