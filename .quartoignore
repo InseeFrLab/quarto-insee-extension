@@ -17,4 +17,4 @@ slides/
 CHANGELOG*
 *.html
 scripts/
-.github/
+.github/workflows/check-render.yml
