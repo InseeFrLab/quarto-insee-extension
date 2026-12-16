@@ -8,9 +8,16 @@ local default_palette = {"bleu", "violet", "jaune", "vert"}
 local color_palette = default_palette
 
 -- Backgrounds set via reveal's native data-background-image (full-bleed, reliable),
--- exactly like the original slide-background.lua. Path hardcoded to inseefrlab to
--- match title-slide-attributes and the footer logos.
-local bg_base = "_extensions/inseefrlab/insee-clair/ressources/revealJs/"
+-- exactly like the original slide-background.lua. quarto.utils.resolve_path donne le
+-- chemin (absolu) du dossier livré avec l'extension, quel que soit son emplacement
+-- d'installation ; on le rend relatif au document pour que le HTML reste valable
+-- avec ou sans embed-resources.
+local function ext_resource(path)
+  local abs = quarto.utils.resolve_path(path)
+  local doc_dir = pandoc.path.directory(quarto.doc.input_file)
+  return (pandoc.path.make_relative(abs, doc_dir, true):gsub("\\", "/"))
+end
+local bg_base = ext_resource("ressources/revealJs") .. "/"
 local titre_bg = {
   bleu   = "2_Template-INSEE-Clair_Intercalaire1.svg",
   violet = "2_Template-INSEE-Clair_Intercalaire2.svg",

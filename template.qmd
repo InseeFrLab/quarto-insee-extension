@@ -1,6 +1,7 @@
 ---
 title: "Titre de la présentation"
 subtitle: "Sous-titre"
+description: "support de présentation aux couleurs de l'Insee"
 author: "Prénom Nom (Insee)"
 date: today
 date-format: "DD/MM/YYYY"
@@ -9,6 +10,10 @@ description: |
 lang: FR-fr
 format: insee-clair-revealjs
 code-fold: show
+
+# Par défaut, tout est intégré dans un seul fichier .html.
+# Décommenter pour produire des fichiers séparés (publier alors le dossier entier) :
+# embed-resources: false
 ---
 
 

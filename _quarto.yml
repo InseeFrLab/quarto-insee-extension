@@ -1,8 +1,10 @@
+# Ce fichier est copié par `quarto use template` : il fait du dossier un projet Quarto
+# (nécessaire pour que _variables.yml soit lu). Pas de liste `render` : le .qmd du
+# template est renommé à l'installation. Le site de doc se rend avec
+# `quarto render index.qmd` (cf. .gitlab-ci.yml).
 project:
   type: default
   title: "Présentation quarto-Insee"
-  render:
-    - "index.qmd"
   output-dir: _output
   resources:
     - "img/"

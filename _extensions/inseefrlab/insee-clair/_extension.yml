@@ -5,16 +5,18 @@ quarto-required: ">=1.4.0"
 contributes:
   formats:
     revealjs:
+      # favicon intégré (data URI) : une chaîne HTML n'est pas réécrite par Quarto,
+      # un chemin vers le fichier ne marcherait que pour un seul emplacement d'installation.
+      # Source : ressources/revealJs/insee_embleme_couleurs_RVB.svg
       header-includes: |
-        <link rel="icon" type="image/png" sizes="32x32"
-          href="_extensions/inseefrlab/insee-clair/ressources/revealJs/insee_embleme_couleurs_RVB.svg">
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FscXVlXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgNDI5LjM1IDQ3MC43NiI+CiAgPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDIuMS4wIEJ1aWxkIDE0MikgIC0tPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuc3QwIHsKICAgICAgICBmaWxsOiAjN2E1N2ZmOwogICAgICB9CgogICAgICAuc3QxIHsKICAgICAgICBmaWxsOiAjYzg2OWZmOwogICAgICB9CgogICAgICAuc3QyIHsKICAgICAgICBmaWxsOiAjMjQ4YmZmOwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8ZyBpZD0iRW1ibMOobWUiPgogICAgPHJlY3QgY2xhc3M9InN0MSIgeD0iMjY2LjQ2IiB5PSIxMDIuNTUiIHdpZHRoPSI2MC4zNSIgaGVpZ2h0PSIyMDUuMDkiLz4KICAgIDxyZWN0IGNsYXNzPSJzdDAiIHg9IjE4NC41IiB5PSIxODEuMjQiIHdpZHRoPSI2MC4zNSIgaGVpZ2h0PSIxMjYuNCIvPgogICAgPHBvbHlnb24gY2xhc3M9InN0MiIgcG9pbnRzPSIxMDIuNTUgMzY5LjIxIDEwNy4wMyAzNjkuMjEgMTYyLjg5IDMwNy42NCAxNjIuODkgMTQ0LjE0IDEwMi41NSAxNDQuMTQgMTAyLjU1IDM2OS4yMSIvPgogIDwvZz4KPC9zdmc+">
 
-      logo: _extensions/inseefrlab/insee-clair/ressources/img/licences/cc/png/by-sa.png #uncomment here to add license logo for instance or comment to hide it
+      logo: ressources/img/licences/cc/png/by-sa.png #uncomment here to add license logo for instance or comment to hide it
       view-distance: 100 # keep all slides rendered → counter sees them all when rendering title slides
       mobile-view-distance: 100
 
       title-slide-attributes:
-        data-background-image: _extensions/inseefrlab/insee-clair/ressources/revealJs/1_Template-INSEE-Clair_premiere-page.svg
+        data-background-image: ressources/revealJs/1_Template-INSEE-Clair_premiere-page.svg
         data-background-size: contain
         data-background-opacity: "1"
       
@@ -26,8 +28,15 @@ contributes:
         - confetti
         - verticator
         - multimodal
+      # fontawesome fournit un shortcode ({{< fa ... >}}), pas un plugin reveal.js
+      shortcodes:
         - fontawesome
-        
+
+      # embed-resources: true (défaut) -> un seul fichier .html autonome, images intégrées.
+      # Pour des fichiers séparés (HTML plus léger, rendu plus rapide, ex. GitLab Pages),
+      # mettre `embed-resources: false` dans l'en-tête du .qmd ou dans _quarto.yml.
+      # Le HTML est alors accompagné de <nom>_files/, _extensions/ et img/ : publier
+      # ou partager le dossier entier (avec output-dir, Quarto les copie dans _output/).
       embed-resources: true
       df-print: paged
       slide-number: c/t
@@ -112,6 +121,7 @@ contributes:
       toc-title: Sommaire
       toc-depth: 1
       
+      # icônes définies dans ressources/css/insee_clair.css (classes .footer-logo-*)
       footer: |
         <a href="https://www.insee.fr/fr/accueil" target="_blank"><img class="footer-logo footer-logo-inseefr" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/1_inseeFR_Noir.svg" alt="Insee.fr"></a>
         <a href="https://bsky.app/profile/insee.fr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logo_bluesky.svg" alt="Bluesky"></a>
