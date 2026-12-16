@@ -61,7 +61,7 @@ Attention, l'utilisation de ce format n'est pas compatible avec les fonctionnali
 Le format fait référence au format mentionné dans le fichier `_extension.yml`[^1]. Les configurations propres à chaque type de support sont précisées dans ce fichier. Il ne reste dans le fichier `_quarto.yml` que les options de configurations potentiellement compatibles avec plusieurs formats.
 
 
-[^1]: Ce fichier est présent dans le dossier `_extensions/insee-clair/`.
+[^1]: Ce fichier est présent dans le dossier `_extensions/inseefrlab/insee-clair/`.
 
 Ainsi, dans ce fichier, vous pouvez voir que le support quarto généré au format ODT s'appuie sur le template mentionné à la ligne suivante :
 
@@ -72,7 +72,7 @@ odt:
 
 C'est dans ce fichier ODT là, dans le volet latéral droit et l'onglet nommé _"Styles et formatage"_ (raccourci F11) que les configurations par défaut sont faites pour chacun des éléments.
 
-![](_extensions/insee-clair/ressources/open_document/volet_lateral_style_et_formatage.png){fig-align="center" width=20%}
+![](_extensions/inseefrlab/insee-clair/ressources/open_document/volet_lateral_style_et_formatage.png){fig-align="center" width=20%}
 
 > La coche en bas à droite nommée *Mise en évidence* permet de visualiser quel formatage est appliqué à chaque ligne.
 
@@ -95,7 +95,7 @@ Pour ce faire, vous pouvez :
 - soit utiliser les styles et formatages récupérés du template et présents dans votre output ;
 - soit créer de nouveaux styles et / ou modifier ceux présents dans votre output en faisant un clique droit sur le style puis *Éditer le style...*. La popup suivante apparaît :
 
-![Fenêtre de style et formatage du titre de niveau 1](_extensions/insee-clair/ressources/open_document/exemple_modification_writer.png){width=100%}
+![Fenêtre de style et formatage du titre de niveau 1](_extensions/inseefrlab/insee-clair/ressources/open_document/exemple_modification_writer.png){width=100%}
 
 <br />
 
@@ -189,7 +189,7 @@ cat(paste("La planète la plus représentée est", top_label_planet, "avec", top
 ```
 <br/>
 
-Dans cet exemple, on peut voir comment il est possible d'injecter des paramètres dans un chunk initialisés dans l'entête yml du fichier quarto :
+Dans cet exemple, on peut voir comment il est possible d'injecter des paramètres dans un chunk initialisés dans l'en-tête yml du fichier quarto :
 
 ```yml
 params:
@@ -434,7 +434,7 @@ Si vous souhaitez approfondir les possibilités de styles et de formatages dans 
 
 - <https://help.libreoffice.org/latest/fr/text/swriter/guide/main.html>
 
-Pour comprendre et faire la distinction entre ce qui est configuré de manière automatique et ce qui ne l'est pas mais qui est pré-formaté dans l'output, vous pouvez faire la comparaison entre l'output de ce fichier quarto (en faisant le render) et le rendu final hébergé dans ce projet dans le dossier suivant : `_extensions/insee-clair/ressources/template_writer_Final.odt`.
+Pour comprendre et faire la distinction entre ce qui est configuré de manière automatique et ce qui ne l'est pas mais qui est pré-formaté dans l'output, vous pouvez faire la comparaison entre l'output de ce fichier quarto (en faisant le render) et le rendu final hébergé dans ce projet dans le dossier suivant : `_extensions/inseefrlab/insee-clair/ressources/template_writer_Final.odt`.
 
 
 

@@ -8,11 +8,10 @@ date-format: "DD/MM/YYYY"
 description: |
   template de support de présentation interactif intégrant la charte graphique de l'Insee
 
+
 slide-tone: false # for blind readers
 chalkboard: false # press the B key to toggle chalkboard
-jump-to-slide: true #press "g" to jump and the number of slide
 mouse-wheel: false
-transition: slide
 
 editor:
   render-on-save: true
@@ -58,11 +57,11 @@ titre de niveau 1
           - liste de niveau 6
 
 ::: {.notes}
-Taper "s" sur le clavier pour ouvrir le mode speaker view. Autoriser l'ouverture de la fenêtre bloquée la première fois par firefox. Fermer la fenêtre qui s'ouvre. Puis retaper sur "s" pour voir apparaitre les notes sur cette slide.
+Taper "s" sur le clavier pour ouvrir le mode *speaker view*. Autoriser l'ouverture de la fenêtre bloquée la première fois par Firefox. Fermer la fenêtre qui s'ouvre. Puis retaper sur "s" pour voir apparaître les notes sur cette slide.
 :::
 
 
-## Titre transparent {#section_0_2 .titreTransparent data-menu-title="Slide sans titre ni numérotation"}
+## Titre transparent {.titreTransparent data-menu-title="Slide sans titre ni numérotation"}
 
 :::{.enteteAvecTitre}
 titre de niveau 1
@@ -78,7 +77,7 @@ titre de niveau 1
 :::
 
 :::{.callout-note}
-Sur une page standard, il vaut mieux mettre un titre de niveau 2 et le cacher que de ne pas en mettre du tout. Si on n'en met pas, ça fait remonter l'entête avec titre de la slide car ce dernier est positionné par rapport au titre de niveau 2.
+Sur une page standard, il vaut mieux mettre un titre de niveau 2 et le cacher que de ne pas en mettre du tout. Si on n'en met pas, ça fait remonter l'en-tête avec titre de la slide car ce dernier est positionné par rapport au titre de niveau 2.
 :::
 
 :::{.listeSansPuceNiveau1}
@@ -123,7 +122,7 @@ Sur une page standard, il vaut mieux mettre un titre de niveau 2 et le cacher qu
 :::
 
 
-::: {.column .coordonnees  .droite width=30%}
+::: {.column .coordonnees .droite width=30%}
 
 :::
 

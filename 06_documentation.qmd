@@ -1,7 +1,7 @@
 
-# Documentation {.backgroundTitre_jaune}
+# Documentation
 
-## Sites de présentation {.backgroundStandard_jaune}
+## Sites de présentation
 
 :::{.enteteAvecTitre}
 documentation
@@ -42,13 +42,13 @@ documentation
 - **Verticator :**
   - [exemple](https://martinomagnifico.github.io/reveal.js-verticator/demo.html#/)
   - [code de l'exemple](https://github.com/Martinomagnifico/quarto-verticator/blob/main/example.qmd)
-- **fontawesome :**
+- **Fontawesome :**
   - [liste des icônes](https://fontawesome.com/search?o=r&m=free)
     - [**Exemple :**]{.souligneRouge} {{< fa icons >}} (sans titre) ; {{< fa envelope title="Une envelope" >}} (avec titre)
 - **[Emoji](https://emojibase.dev/shortcodes/?) :** prendre le texte de la colonne "Github"
 
 
-# Titre de troisième partie qui doit être super long pour rentrer sur 2 lignes {#chapters_7 .backgroundTitre_vert}
+# Titre de troisième partie qui doit être super long pour rentrer sur 2 lignes
 
 ## Sous-titre 3ème partie {.backgroundStandard}
 
@@ -61,7 +61,7 @@ TITRE DE TROISIEME PARTIE QUI DOIT ÊTRE SUPER LONG POUR RENTRER SUR 2 LIGNES
 :::
 
 ::: {.listeSansPuceNiveau1 .interligne2}
-- [Le retour à la ligne dans l'entête de cette page standard est permis grâce à l'insertion d'une balise `<br/>`.]{.puceListFleche}
+- [Le retour à la ligne dans l'en-tête de cette page standard est permis grâce à l'insertion d'une balise `<br/>`.]{.puceListFleche}
 - [Il est repositionné correctement grâce à l'utilisation de la classe `.enteteAvecTitreSur2lignes` à la place de la classe `.enteteAvecTitre`.]{.puceListFleche}
 
 :::

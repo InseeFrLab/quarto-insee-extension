@@ -3,25 +3,29 @@ title: "Titre de la présentation"
 subtitle: "Sous-titre"
 author: "Prénom Nom (Insee)"
 date: today
+date-format: "DD/MM/YYYY"
+description: |
+  template de support de présentation interactif intégrant la charte graphique de l'Insee
 lang: FR-fr
 format: insee-clair-revealjs
+code-fold: show
 ---
 
 
 # Titre de niveau 1
 
 :::{.logoTopRightTitre}
-![](img/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
+![](_extensions/inseefrlab/insee-clair/ressources/img/logo_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
 :::
 
-## Titre de niveau 2 {.backgroundStandard_bleu}
+## Titre de niveau 2
 
 :::{.enteteAvecTitre}
 titre de niveau 1
 :::
 
 :::{.logoTopLeftStandard}
-![](img/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
+![](_extensions/inseefrlab/insee-clair/ressources/img/logo_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
 :::
 
 
@@ -62,7 +66,7 @@ titre de niveau 1
 :::
 
 :::{.callout-note}
-Sur une page standard, il vaut mieux mettre un titre de niveau 2 et le cacher que de ne pas en mettre du tout. Si on n'en met pas, ça fait remonter l'entête avec titre de la slide car ce dernier est positionné par rapport au titre de niveau 2.
+Sur une page standard, il vaut mieux mettre un titre de niveau 2 et le cacher que de ne pas en mettre du tout. Si on n'en met pas, ça fait remonter l'en-tête avec titre de la slide car ce dernier est positionné par rapport au titre de niveau 2.
 :::
 
 :::{.listeSansPuceNiveau1}
@@ -76,7 +80,7 @@ Sur une page standard, il vaut mieux mettre un titre de niveau 2 et le cacher qu
 
 # Styles par défaut
 
-## Style du texte {.backgroundStandard_violet}
+## Style du texte
 
 :::{.enteteAvecTitre}
 Styles par défaut
@@ -98,13 +102,13 @@ Styles par défaut
 <br>
 <u>_exemple de balises combinées avec markdown_</u> :  `<u>_exemple de balises combinées avec markdown_</u>`
 
-## Style du texte
+## Style du texte (2^nd^ partie)
 
 :::{.enteteAvecTitre}
 Styles par défaut
 :::
 
-[gras]{.bold} : `[gras]{.bold}`&emsp;
+[gras]{.bold} : `[gras]{.bold}`
 
 [très gras]{.bolder} : `[très gras]{.bolder}`
 
@@ -289,7 +293,7 @@ TCAM=\sqrt[n]\frac{valeurfinale}{valeurinitiale}-1
 $$
 
 
-#### Equation sur plusieurs lignes
+#### Équation sur plusieurs lignes
 
 <br>
 
@@ -298,7 +302,7 @@ $$
 ```
 $$\begin{align}
 (a+b)^3 &=(a+b)^2(a+b)\\
-        &=(a^2+2ab+a^2)(a+b)\\
+        &=(a^2+2ab+b^2)(a+b)\\
         &=a^3+3a^2b+3ab^2+b^3
 \end{align}$$
 ```
@@ -308,243 +312,94 @@ $$\begin{align}
 
 $$\begin{align}
 (a+b)^3 &=(a+b)^2(a+b)\\
-        &=(a^2+2ab+a^2)(a+b)\\
+        &=(a^2+2ab+b^2)(a+b)\\
         &=a^3+3a^2b+3ab^2+b^3
 \end{align}$$
 :::
 
 
 
-# Comment moduler la présentation
 
-## Modularité de fichiers quarto (.qmd) {.backgroundStandard_jaune}
+# Documentation
 
-:::{.enteteAvecTitre}
-Comment moduler la présentation ?
-:::
-
-:::{.listeSansPuceNiveau1}
-- [Il est possible d'externaliser une partie du support en créant un fichier quarto et en l'intégrant dans le fichier principal avec le code suivant :]{.puceListFleche}
-:::
-
-[`{{< include 02_modulariteSupport.qmd >}}`]{.center}
-
-:::{.listeSansPuceNiveau1}
-
-- [Ce "shortcode" doit apparaitre seul sur une ligne et doit être entouré de lignes vides.]{.puceListFleche}
-- [Cela revient à copier et coller le texte du fichier inclus dans le fichier principal.]{.puceListFleche}
-- [Chaque partie lancée unitairement intègre automatiquement le style de la charte choisie, et cela grâce à l'option `*.qmd` présent dans la partie **render** du fichier [_quarto.yml]{.italic}
-]{.puceListFleche}
-- Ce fichier doit être préfixé par un ["_"]{.rouge_insee} pour ne pas être ignoré par l'option render du fichier yml.
-
-:::
-
-
-## Utilisation de variables
+## Sites de présentation
 
 :::{.enteteAvecTitre}
-Comment moduler la présentation ?
+documentation
 :::
 
-#### Utilisation du fichier _variables.yml
+#### Quarto :
 
-:::{.listeSansPuceNiveau1}
-
-- [il est possible de récupérer et utiliser les variables présentes dans ce fichier avec le shortcode [var]{.rouge_insee} :]{.puceListFleche}
-[{{{< var variables.version >}}} : {{< var variables.version >}}]{.center}
-:::
-
-[[*Exemple :*]{.souligneRouge} Ainsi, au sein de l'{{< var variables.organisation >}}, vous pouvez contacter le support technique via l'adresse mail suivante : {{< var variables.supportTechnique >}}]{.tiny}
+- [Présentation des fonctionnalités Quarto](https://quarto.org/docs/presentations/revealjs/demo/#/title-slide){target="_blank" preview-link="false"}
+- [Code source associé à la présentation Quarto](https://github.com/quarto-dev/quarto-web/blob/main/docs/presentations/revealjs/demo/index.qmd)
+- [documentation quarto](https://quarto.org/docs/presentations/)
+- [quarto-tip_A_Day](https://mine-cetinkaya-rundel.github.io/quarto-tip-a-day/)
 
 
+#### Insee :
 
-#### Utilisation des métadonnées
+- [charte graphique Insee](https://intranet.insee.fr/jcms/c_2182990/la-charte-graphique-editoriale)
 
-:::{.listeSansPuceNiveau1}
 
-- [Pour utiliser un mot clé présent dans les parties yml des fichiers (ex: [_quarto.yml]{.italic}), il faudra utiliser le shortcode [meta]{.rouge_insee} :]{.puceListFleche}
-:::
 
-[[*Exemple :*]{.souligneRouge} Pour ce support, les dimensions de la page sont de {{< meta height >}} (hauteur) x {{< meta width >}} (largeur). Cette partie du support a pour vocation de créer un {{< meta description >}}.]{.tiny}
-
-## Intégration statique de données et de code R
+## Technologies utilisées {.backgroundStandard_multi}
 
 :::{.enteteAvecTitre}
-Comment moduler la présentation ?
+documentation
 :::
 
-::::{.columns}
+:::{.incremental}
 
-:::{.column .print_code}
-
-```{.r airQualityCode}
-#| echo: true
-#| output: false
-#| fig-cap: Temperature and ozone level.
-#| warning: false
-library(ggplot2)
-
-ggplot(airquality, aes(Temp, Ozone)) +
-  geom_point() +
-  geom_smooth(method = "loess")
-```
+- [Documentation markdown](https://quarto.org/docs/authoring/markdown-basics.html)
+- [Documentation revealjs](https://revealjs.com/)
+- [Documentation scss](https://www.w3schools.com/sass/default.php)
+- [Documentation css](https://www.w3schools.com/css/default.asp)
 :::
 
-:::{.column}
-
-@fig-airquality further explores the impact of temperature on ozone level.
-
-```{.r airQualityGraph}
-#| echo: false
-#| output: true
-#| label: fig-airquality
-#| fig-cap: Temperature and ozone level.
-#| warning: false
-
-ggplot(airquality, aes(Temp, Ozone)) +
-  geom_point() +
-  geom_smooth(method = "loess")
-```
-:::
-::::
-
-## Intégration statique de données et de code R (part2)
+## Extensions utilisées {.backgroundStandard}
 
 :::{.enteteAvecTitre}
-Comment moduler la présentation ?
+documentation
 :::
 
-### Exemple 1 : avec un chunk
+- **Pointer :** presser "q" pour changer le pointer de la souris
+- **Confetti :** presser "c" pour envoyer des confettis
+- **Verticator :**
+  - [exemple](https://martinomagnifico.github.io/reveal.js-verticator/demo.html#/)
+  - [code de l'exemple](https://github.com/Martinomagnifico/quarto-verticator/blob/main/example.qmd)
+- **Multimodal** : <https://github.com/Martinomagnifico/quarto-multimodal>
+- **Fontawesome :** 
+  - installation manuelle à faire :arrow_right: <https://github.com/quarto-ext/fontawesome>
+    - [liste des icônes](https://fontawesome.com/search?o=r&m=free)
+    - [**Exemple :**]{.souligneRouge} {{< fa icons >}} (sans titre) ; {{< fa envelope title="Une envelope" >}} (avec titre)
+- **[Emoji](https://emojibase.dev/shortcodes/?) :** prendre le texte de la colonne "Github"
 
-::::{.columns}
 
-:::{.column}
+# Titre de troisième partie qui doit être super long pour rentrer sur 2 lignes
 
-#### {{< fa solid arrow-right >}} sans mise en forme
+## Sous-titre 3ème partie {.backgroundStandard}
 
-```{.r repartition_sex_genre1}
-# repartition_sex_genre
-
-head(moy_taille_poids_selon_espece)
-
-```
-
-:::
-:::{.column}
-
-#### {{< fa solid arrow-right >}} avec une mise en forme (Kable)
-
-```{.r repartition_sex_genre2}
-# repartition_sex_genre
-
-knitr::kable(head(moy_taille_poids_selon_espece), format = "html", table.attr = "style='width:100%;'")
-```
-
-:::
-::::
-
-## Intégration statique de données et de code R (part3)
-
-:::{.enteteAvecTitre}
-Comment moduler la présentation ?
+:::{.logoTopLeftStandard}
+![](_extensions/inseefrlab/insee-clair/ressources/img/logo_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
 :::
 
-### Exemple 2 : avec un chunk dans le chunk
-
-````
----
-title: "My document"
----
-
-#### Exemple 1 : avec un chunk
-
-```{.r}
-# repartition_sex_genre
-
-head(moy_taille_poids_selon_espece)
-
-knitr::kable(head(moy_taille_poids_selon_espece),
-        format = "html",
-        table.attr = "style='width:100%;'")
-
-```
-
-Some additional markdown content.
-
-````
-
-
-## Intégration dynamique de données {.backgroundStandard .scrollable}
-
-:::{.enteteAvecTitre}
-Comment moduler la présentation ?
+:::{.enteteAvecTitreSur2lignes}
+TITRE DE TROISIEME PARTIE QUI DOIT ÊTRE SUPER LONG POUR RENTRER SUR 2 LIGNES
 :::
 
-::: {.panel-tabset}
+::: {.listeSansPuceNiveau1 .interligne2}
+- [Le retour à la ligne dans l'en-tête de cette page standard est permis grâce à l'insertion d'une balise `<br/>`.]{.puceListFleche}
+- [Il est repositionné correctement grâce à l'utilisation de la classe `.enteteAvecTitreSur2lignes` à la place de la classe `.enteteAvecTitre`.]{.puceListFleche}
 
-## avec le package DT
-
-```{.r tableDT}
-
-DT::datatable(moy_taille_poids_selon_espece,
-              # plugins = 'scrollResize',
-              extensions = c('Buttons','Responsive'),
-              class = 'cell-border stripe',
-              rownames = TRUE,
-              # fillContainer = TRUE,
-              caption = "Moyenne de la taille et du poids des espèces animales présentes dans Starwars",
-              options = list(
-                  columnDefs = list(list(className = 'dt-center', targets = 2:3)),
-                  language = fr,
-                  dom = 'flrBtip',
-                    pageLength = 10,
-                    lengthMenu = c(5, 10, 15, 20)
-              )
-) %>%
-  formatRound(c('avg_height','avg_mass'), 2)
-
-```
-
-## avec le package Plotly
-
-:::{.centerWidget .widgetWidth80}
-```{.r Plot_taillePoid}
-
-plot_taille_poids_par_sexe
-
-```
 :::
 
 
+::: {.notes}
+Speaker notes go here.
+:::
 
 
-
-
-# Another section
-
-## This is another slide
-Coucou
-
-# Another very long section title that needs to span over 2 lines
-
-## Tatamm
-
-Et voilà du texte dedans
-
-# Et une sixième partie
-
-## Pour la gloire
-
-Tchou
-
-# Et enfin cela ne marche pas du tout Canabis
-
-## Une slide autre
-
-Que voici
-
-
-# {#pageDeFin data-menu-title="Page finale" .unnumbered}
+## {#pageDeFin data-menu-title="Page finale" .unnumbered}
 
 :::: {.columns .coordonneesFinales}
 

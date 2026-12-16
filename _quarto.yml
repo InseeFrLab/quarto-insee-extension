@@ -6,13 +6,13 @@ project:
   output-dir: _output
   resources:
     - "img/"
+    - "videos/"
 
 format:
   insee-clair-revealjs: default
 
 fig-cap-location: bottom
 
-from: markdown+emoji
 lang: "fr"
 
 execute:
@@ -21,3 +21,4 @@ execute:
   message: false
   warning: false
   error: true
+  
