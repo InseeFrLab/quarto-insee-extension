@@ -4,9 +4,9 @@ description: |
 code-fold: show
 ---
 
-# Comment moduler la présentation {#chapters_2 .backgroundTitre_jaune}
+# Comment moduler la présentation
 
-## Modularité de fichiers quarto (.qmd) {#section_2_1 .backgroundStandard_jaune}
+## Modularité de fichiers quarto (.qmd)
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -20,7 +20,7 @@ Comment moduler la présentation ?
 
 :::{.listeSansPuceNiveau1}
 
-- [Ce "shortcode" doit apparaitre seul sur une ligne et doit être entouré de lignes vides.]{.puceListFleche}
+- [Ce "shortcode" doit apparaître seul sur une ligne et doit être entouré de lignes vides.]{.puceListFleche}
 - [Cela revient à copier et coller le texte du fichier inclus dans le fichier principal.]{.puceListFleche}
 - [Chaque partie lancée unitairement intègre automatiquement le style de la charte choisie, et cela grâce à l'option `*.qmd` présent dans la partie **render** du fichier [_quarto.yml]{.italic}
 ]{.puceListFleche}
@@ -30,7 +30,7 @@ Comment moduler la présentation ?
 
 {{< include R/data.qmd >}}
 
-## Utilisation de variables {#section_2_2 .backgroundStandard}
+## Utilisation de variables {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -57,7 +57,7 @@ Comment moduler la présentation ?
 
 [[*Exemple :*]{.souligneRouge} Pour ce support, les dimensions de la page sont de {{< meta height >}} (hauteur) x {{< meta width >}} (largeur). Cette partie du support a pour vocation de créer un {{< meta description >}}.]{.tiny}
 
-## Intégration statique de données et de code R {#section_2_3 .backgroundStandard}
+## Intégration statique de données et de code R {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -72,6 +72,7 @@ Comment moduler la présentation ?
 #| output: false
 #| fig-cap: Temperature and ozone level.
 #| warning: false
+
 library(ggplot2)
 
 ggplot(airquality, aes(Temp, Ozone)) + 
@@ -98,7 +99,7 @@ ggplot(airquality, aes(Temp, Ozone)) +
 :::
 ::::
 
-## Intégration statique de données et de code R (part2) {#section_2_4 .backgroundStandard}
+## Intégration statique de données et de code R (part2) {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -133,7 +134,7 @@ knitr::kable(head(moy_taille_poids_selon_espece), format = "html", table.attr = 
 :::
 ::::
 
-## Intégration statique de données et de code R (part3) {#section_2_5 .backgroundStandard}
+## Intégration statique de données et de code R (part3) {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -164,7 +165,7 @@ Some additional markdown content.
 ````
 
 
-## Intégration dynamique de données {#section_2_6 .backgroundStandard .scrollable}
+## Intégration dynamique de données {.backgroundStandard .scrollable}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -207,7 +208,7 @@ plot_taille_poids_par_sexe
 
 :::
 
-## Mise en page de graphiques générés avec Plotly {#section_2_7 .backgroundStandard}
+## Mise en page de graphiques générés avec Plotly {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -224,7 +225,7 @@ La mise en forme de l'élément interactif dépend de la nature de l'élément.
 - [Il vous faudra donc ajuster la taille de la div au graphique ou inversement pour que la mise en page soit propre.]{.puceListFleche}
 :::
 
-## Mise en page de graphiques générés avec Plotly {#section_2_8 .backgroundStandard}
+## Mise en page de graphiques générés avec Plotly {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -245,7 +246,7 @@ ggplotly(p)
 :::
 
 
-## Mise en page de graphiques générés avec ggplot2 {#section_2_9 .backgroundStandard}
+## Mise en page de graphiques générés avec ggplot2 {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -262,7 +263,7 @@ p
 ```
 
 
-## Mise en page de cartes générées avec leaflet {#section_2_10 .backgroundStandard}
+## Mise en page de cartes générées avec Leaflet {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -287,7 +288,7 @@ output_map
 :::
 
 
-## Mise en page de plusieurs éléments côte à côte {#section_2_11 .backgroundStandard}
+## Mise en page de plusieurs éléments côte à côte {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment moduler la présentation ?
@@ -310,15 +311,4 @@ output_map
 fig
 
 ```
-
-
-
-
-
-
-
-
-
-
-
 

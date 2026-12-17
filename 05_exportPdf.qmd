@@ -1,6 +1,6 @@
-# Comment faire un export du support de présentation ? {#chapters_5 .backgroundTitre_violet}
+# Comment faire un export du support de présentation ?
 
-## PDF : Mode opératoire {#section_5_1 .backgroundStandard_violet}
+## PDF : Mode opératoire
 
 :::{.enteteAvecTitre}
 Comment faire un export du support de présentation ?
@@ -19,7 +19,7 @@ Le mode export PDF est activé quand le support passe en navigation verticale (s
     - sélectionner dans le champ destination "Enregistrer au format PDF"
     - cocher l'option "Imprimer les arrières plans"
 
-## Autres formats {#section_5_2 .backgroundStandard}
+## Autres formats {.backgroundStandard}
 
 :::{.enteteAvecTitre}
 Comment faire un export du support de présentation ?
@@ -27,7 +27,7 @@ Comment faire un export du support de présentation ?
 
 Il est possible de faire des exports sous d'autres formats avec quarto, et de les cumuler au sein du projet. Par exemple, dans ce support, il est possible de faire un export (relativement sommaire) au format **.odt**, ouvrable avec la suite libreOffice. Pour ce faire :
 
-- dans Rstudio, ouvrer le fichier .qmd, et cliquer sur la flèche déroulante acollée au bouton "render". Cliquer sur "Render odt".
+- dans Rstudio, ouvrer le fichier .qmd, et cliquer sur la flèche déroulante accolée au bouton "render". Cliquer sur "Render odt".
 
 
 

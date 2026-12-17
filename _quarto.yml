@@ -1,29 +1,20 @@
+# Ce fichier est copié par `quarto use template` : il fait du dossier un projet Quarto
+# (nécessaire pour que _variables.yml soit lu). Pas de liste `render` : le .qmd du
+# template est renommé à l'installation. Le site de doc se rend avec
+# `quarto render index.qmd` (cf. .gitlab-ci.yml).
 project:
   type: default
   title: "Présentation quarto-Insee"
   output-dir: _output
   resources:
-    - "_extensions/"
-    - "css/"
-    - "data/"
     - "img/"
     - "videos/"
-    - "js/"
-    - "R/"
-    - "modulesCompl/"
-    - "*.html"
-    - "*_files/"
-  render:
-    - "*.qmd"
-    - "!R/data.qmd"
-    
+
 format:
   insee-clair-revealjs: default
-  insee-clair-odt: default
-  
+
 fig-cap-location: bottom
 
-from: markdown+emoji
 lang: "fr"
 
 execute:
@@ -32,9 +23,4 @@ execute:
   message: false
   warning: false
   error: true
-
-revealjs-plugins:
-  - pointer
-  - confetti
-  - verticator
-  - multimodal
+  
