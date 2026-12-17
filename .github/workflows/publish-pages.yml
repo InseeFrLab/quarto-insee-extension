@@ -4,7 +4,7 @@ name: Publication GitHub Pages
 
 on:
   push:
-    branches: [main, dev_extension]
+    branches: main
   workflow_dispatch:
 
 permissions:
