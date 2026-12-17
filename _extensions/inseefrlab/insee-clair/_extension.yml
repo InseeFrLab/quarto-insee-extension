@@ -11,7 +11,7 @@ contributes:
       header-includes: |
         <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iQ2FscXVlXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgNDI5LjM1IDQ3MC43NiI+CiAgPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDIuMS4wIEJ1aWxkIDE0MikgIC0tPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuc3QwIHsKICAgICAgICBmaWxsOiAjN2E1N2ZmOwogICAgICB9CgogICAgICAuc3QxIHsKICAgICAgICBmaWxsOiAjYzg2OWZmOwogICAgICB9CgogICAgICAuc3QyIHsKICAgICAgICBmaWxsOiAjMjQ4YmZmOwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8ZyBpZD0iRW1ibMOobWUiPgogICAgPHJlY3QgY2xhc3M9InN0MSIgeD0iMjY2LjQ2IiB5PSIxMDIuNTUiIHdpZHRoPSI2MC4zNSIgaGVpZ2h0PSIyMDUuMDkiLz4KICAgIDxyZWN0IGNsYXNzPSJzdDAiIHg9IjE4NC41IiB5PSIxODEuMjQiIHdpZHRoPSI2MC4zNSIgaGVpZ2h0PSIxMjYuNCIvPgogICAgPHBvbHlnb24gY2xhc3M9InN0MiIgcG9pbnRzPSIxMDIuNTUgMzY5LjIxIDEwNy4wMyAzNjkuMjEgMTYyLjg5IDMwNy42NCAxNjIuODkgMTQ0LjE0IDEwMi41NSAxNDQuMTQgMTAyLjU1IDM2OS4yMSIvPgogIDwvZz4KPC9zdmc+">
 
-      logo: ressources/img/licences/cc/png/by-sa.png #uncomment here to add license logo for instance or comment to hide it
+      logo: ressources/img/licences/cc/by-sa.svg #uncomment here to add license logo for instance or comment to hide it
       view-distance: 100 # keep all slides rendered → counter sees them all when rendering title slides
       mobile-view-distance: 100
 
@@ -123,14 +123,14 @@ contributes:
       
       # icônes définies dans ressources/css/insee_clair.css (classes .footer-logo-*)
       footer: |
-        <a href="https://www.insee.fr/fr/accueil" target="_blank"><img class="footer-logo footer-logo-inseefr" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/1_inseeFR_Noir.svg" alt="Insee.fr"></a>
-        <a href="https://bsky.app/profile/insee.fr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logo_bluesky.svg" alt="Bluesky"></a>
-        <a href="https://www.instagram.com/insee_fr/" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logo_instagram.svg" alt="Instagram"></a>
-        <a href="https://www.linkedin.com/company/insee" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logoLinkedIn_rond.svg" alt="LinkedIn"></a>
-        <a href="https://x.com/InseeFr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logo_X.svg" alt="X"></a>
-        <a href="https://www.youtube.com/channel/UChCCvJTbZEYsCXyfu27eQ6g" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logoYoutube_rond.svg" alt="YouTube"></a>
-        <a href="https://blog.insee.fr/" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/logo_blog.svg" alt="Blog"></a>
-        <a href="https://www.insee.fr/fr/information/2381941" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/flux_rss.svg" alt="RSS"></a>
+        <a href="https://www.insee.fr/fr/accueil" target="_blank"><img class="footer-logo footer-logo-inseefr" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/1_inseeFR_Noir.svg" alt="Insee.fr"></a>
+        <a href="https://bsky.app/profile/insee.fr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_bluesky.svg" alt="Bluesky"></a>
+        <a href="https://www.instagram.com/insee_fr/" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_instagram.svg" alt="Instagram"></a>
+        <a href="https://www.linkedin.com/company/insee" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logoLinkedIn_rond.svg" alt="LinkedIn"></a>
+        <a href="https://x.com/InseeFr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_X.svg" alt="X"></a>
+        <a href="https://www.youtube.com/channel/UChCCvJTbZEYsCXyfu27eQ6g" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logoYoutube_rond.svg" alt="YouTube"></a>
+        <a href="https://blog.insee.fr/" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_blog.svg" alt="Blog"></a>
+        <a href="https://www.insee.fr/fr/information/2381941" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/flux_rss.svg" alt="RSS"></a>
 
       filters:
         - auto-colors.lua

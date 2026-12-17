@@ -91,7 +91,7 @@ Ces problèmes viennent du fait que la librairie mathJax et les pages javascript
 Si vous souhaitez mettre le support sous licence libre, il est possible de faire apparaître le logo de la licence que vous aurez choisi dans la page de garde du diaporama. Pour cela, vous pouvez faire une issue dans ce dépôt gitlab. Une licence _open source_ permet de rendre le code source de votre présentation accessible, modifiable et redistribuable tout en respectant certaines conditions définies par la licence que vous aurez choisie, comme par exemple l'affichage de l'origine du code. Vous pouvez trouver des explications détaillées sur le principe des licences et le choix de l'une d'entre elles [ici](https://zestedesavoir.com/tutoriels/261/le-droit-dauteur-creative-commons-et-les-licences-sur-zeste-de-savoir/). Par exemple, pour indiquer que votre support est sous licence Common Creative BY-SA, vous pouvez modifier le fichier `_quarto.yml` en décommentant et modifiant la ligne 28 de la manière suivante :
 
 ```
-logo: img/licences/cc/png/by-sa.png
+logo: img/licences/cc/by-sa.svg
 ```
 
 ## :eight: Contribution
