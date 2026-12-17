@@ -29,9 +29,7 @@ pages:
     - echo "Format choisi (_variables.yml) : $COULEURFORMAT"
     # paquets R aux versions de renv.lock (.Rprofile active renv)
     - Rscript -e 'renv::restore(prompt = FALSE)'
-    - quarto render index.qmd --to insee-$COULEURFORMAT-revealjs
-    # la vidéo est appelée via data-modal-url : Quarto ne la copie pas
-    - cp -r videos _output/
+    - quarto render template.qmd --to insee-$COULEURFORMAT-revealjs 
     - mkdir -p public
     - mv _output/* public/
 
