@@ -1,0 +1,14 @@
+project:
+  type: default
+  title: "Présentation quarto-Insee"
+  render:
+    - template.qmd
+
+format:
+  insee-clair-revealjs: default
+
+fig-cap-location: bottom
+
+lang: "fr"
+
+  
