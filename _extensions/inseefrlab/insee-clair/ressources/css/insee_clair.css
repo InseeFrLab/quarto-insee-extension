@@ -137,14 +137,14 @@
   display: inline-block;
   background: center / contain no-repeat;
 }
-.reveal .footer .footer-logo-inseefr { background-image: url(../img/logos/svg/1_inseeFR_Noir.svg); }
-.reveal .footer .footer-logo-bluesky { background-image: url(../img/logos/svg/logo_bluesky.svg); }
-.reveal .footer .footer-logo-instagram { background-image: url(../img/logos/svg/logo_instagram.svg); }
-.reveal .footer .footer-logo-linkedin { background-image: url(../img/logos/svg/logoLinkedIn_rond.svg); }
-.reveal .footer .footer-logo-x { background-image: url(../img/logos/svg/logo_X.svg); }
-.reveal .footer .footer-logo-youtube { background-image: url(../img/logos/svg/logoYoutube_rond.svg); }
-.reveal .footer .footer-logo-blog { background-image: url(../img/logos/svg/logo_blog.svg); }
-.reveal .footer .footer-logo-rss { background-image: url(../img/logos/svg/flux_rss.svg); }
+.reveal .footer .footer-logo-inseefr { background-image: url(../img/logos/web/1_inseeFR_Noir.svg); }
+.reveal .footer .footer-logo-bluesky { background-image: url(../img/logos/web/logo_bluesky.svg); }
+.reveal .footer .footer-logo-instagram { background-image: url(../img/logos/web/logo_instagram.svg); }
+.reveal .footer .footer-logo-linkedin { background-image: url(../img/logos/web/logoLinkedIn_rond.svg); }
+.reveal .footer .footer-logo-x { background-image: url(../img/logos/web/logo_X.svg); }
+.reveal .footer .footer-logo-youtube { background-image: url(../img/logos/web/logoYoutube_rond.svg); }
+.reveal .footer .footer-logo-blog { background-image: url(../img/logos/web/logo_blog.svg); }
+.reveal .footer .footer-logo-rss { background-image: url(../img/logos/web/flux_rss.svg); }
 
 /* footer visible seulement première slide et pagedeFin*/
 .reveal .footer {
