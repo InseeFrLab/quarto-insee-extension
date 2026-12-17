@@ -123,15 +123,15 @@ contributes:
       
       # icônes définies dans ressources/css/insee_clair.css (classes .footer-logo-*)
       footer: |
-        <a href="https://www.insee.fr/fr/accueil" target="_blank"><img class="footer-logo footer-logo-inseefr" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/1_inseeFR_Noir.svg" alt="Insee.fr"></a>
-        <a href="https://bsky.app/profile/insee.fr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_bluesky.svg" alt="Bluesky"></a>
-        <a href="https://www.instagram.com/insee_fr/" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_instagram.svg" alt="Instagram"></a>
-        <a href="https://www.linkedin.com/company/insee" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logoLinkedIn_rond.svg" alt="LinkedIn"></a>
-        <a href="https://x.com/InseeFr" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_X.svg" alt="X"></a>
-        <a href="https://www.youtube.com/channel/UChCCvJTbZEYsCXyfu27eQ6g" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logoYoutube_rond.svg" alt="YouTube"></a>
-        <a href="https://blog.insee.fr/" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/logo_blog.svg" alt="Blog"></a>
-        <a href="https://www.insee.fr/fr/information/2381941" target="_blank"><img class="footer-logo" src="_extensions/inseefrlab/insee-clair/ressources/img/logos/web/flux_rss.svg" alt="RSS"></a>
-
+        <a href="https://www.insee.fr/fr/accueil" target="_blank" aria-label="Insee.fr"><span class="footer-logo footer-logo-inseefr"></span></a>
+        <a href="https://bsky.app/profile/insee.fr" target="_blank" aria-label="Bluesky"><span class="footer-logo footer-logo-bluesky"></span></a>
+        <a href="https://www.instagram.com/insee_fr/" target="_blank" aria-label="Instagram"><span class="footer-logo footer-logo-instagram"></span></a>
+        <a href="https://www.linkedin.com/company/insee" target="_blank" aria-label="LinkedIn"><span class="footer-logo footer-logo-linkedin"></span></a>
+        <a href="https://x.com/InseeFr" target="_blank" aria-label="X"><span class="footer-logo footer-logo-x"></span></a>
+        <a href="https://www.youtube.com/channel/UChCCvJTbZEYsCXyfu27eQ6g" target="_blank" aria-label="YouTube"><span class="footer-logo footer-logo-youtube"></span></a>
+        <a href="https://blog.insee.fr/" target="_blank" aria-label="Blog"><span class="footer-logo footer-logo-blog"></span></a>
+        <a href="https://www.insee.fr/fr/information/2381941" target="_blank" aria-label="RSS"><span class="footer-logo footer-logo-rss"></span></a>
+        
       filters:
         - auto-colors.lua
 
