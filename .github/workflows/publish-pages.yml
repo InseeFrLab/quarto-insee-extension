@@ -4,7 +4,7 @@ name: Publication GitHub Pages
 
 on:
   push:
-    branches: [main, dev_extension]
+    branches: main
   workflow_dispatch:
 
 permissions:
@@ -17,50 +17,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  build-publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          version: 1.11.9
-
-      # bibliothèques système des paquets de renv.lock pour Ubuntu 24.04, d'après
-      # https://packagemanager.posit.co/__api__/repos/cran/sysreqs (pandoc exclu : fourni par Quarto)
-      - name: Dépendances système
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y cmake make libabsl-dev libcurl4-openssl-dev libssl-dev \
-            libfontconfig1-dev libfreetype6-dev libfribidi-dev libharfbuzz-dev \
-            libgdal-dev gdal-bin libgeos-dev libproj-dev libsqlite3-dev libudunits2-dev \
-            libicu-dev libjpeg-dev libpng-dev libtiff-dev libwebp-dev libuv1-dev \
-            libxml2-dev zlib1g-dev
-
-      - uses: r-lib/actions/setup-r@v2
-        with:
-          r-version: renv          # version lue dans renv.lock
-          use-public-rspm: true    # paquets binaires : installation rapide
-
-      - uses: r-lib/actions/setup-renv@v2   # renv::restore() avec cache
+      - name: Install Quarto CLI
+        uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Rendu
-        run: quarto render index.qmd --to insee-clair-revealjs
-
-      # la vidéo est appelée via data-modal-url : Quarto ne la copie pas
-      - name: Ressources non détectées par Quarto
-        run: cp -r videos _output/
-
-      - uses: actions/upload-pages-artifact@v3
+        uses: quarto-dev/quarto-actions/publish@v2
         with:
-          path: _output
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          target: gh-pages

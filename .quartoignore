@@ -1,20 +1,29 @@
-# Site de documentation (index.qmd et ses dépendances) : pas copié par `quarto use template`
-index.qmd
-0*.qmd
-R/
-data/
-renv/
-renv.lock
-params.yml
-*.Rproj
+
+# You can also include other files alongside template.qmd and they will be copied as well.
+# Note that by default, Quarto will exclude common GitHub repository files when copying an 
+# extension template. This includes any file name or directory starting with a . (e.g. .gitignore),
+# README.md, LICENSE, etc. If you’d like, you can place a .quartoignore file in the root of your repository 
+# with each line of the file being a glob describing file(s) to ignore (using syntax like a .gitignore file).
+
+# cancel the built-in "skip everything hidden" rule
+!.*
+
+# Usual git files to ignore
+.git/
 LICENCE.md
-videos/
+README.md
+CHANGELOG*
+.gitignore
+.github/workflows/check-render.yml
+
+# Extension file
+img/background_jobs_rstudio.png
+img/renders_quarto.png
+scripts/
+.quartoignore
+
+# Template sub products 
+*.html
+
 # export ODT : pas encore prêt (images manquantes)
 template_writer.qmd
-dev.R
-_output/
-slides/
-CHANGELOG*
-*.html
-scripts/
-.github/workflows/check-render.yml
