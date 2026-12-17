@@ -19,7 +19,7 @@ code-fold: show
 # Titre de niveau 1
 
 :::{.logoTopRightTitre}
-![](_extensions/inseefrlab/insee-clair/ressources/img/logos/logos_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
+![](img/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
 :::
 
 ## Titre de niveau 2
@@ -29,7 +29,7 @@ titre de niveau 1
 :::
 
 :::{.logoTopLeftStandard}
-![](_extensions/inseefrlab/insee-clair/ressources/img/logos/logos_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
+![](img/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
 :::
 
 
@@ -384,7 +384,7 @@ documentation
 ## Sous-titre 3ème partie {.backgroundStandard}
 
 :::{.logoTopLeftStandard}
-![](_extensions/inseefrlab/insee-clair/ressources/img/logos/logos_Regions/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
+![](img/LOGOS_AUVERGNE-RHONE-ALPES_SIGNATURE_CMJN.jpg)
 :::
 
 :::{.enteteAvecTitreSur2lignes}
