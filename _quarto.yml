@@ -1,5 +1,5 @@
 project:
-  type: default
+  type: website
   title: "Présentation quarto-Insee"
   render:
     - template.qmd
